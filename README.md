@@ -105,6 +105,4 @@ To reset the app, close it and delete the `data/` folder. Back up this folder to
 
 This tool is for personal planning and tracking only. It is not financial advice, and results depend entirely on the NAV data you provide.
 
-## License
-
-Add your license here (for example, MIT) and include a `LICENSE` file in the repository.
+ 
