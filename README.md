@@ -1,21 +1,6 @@
  # SIP Goal Planner
 
 A desktop app for planning and tracking mutual fund SIPs (Systematic Investment Plans) against financial goals. Built with Python, Tkinter, pandas and matplotlib. All data is stored locally in CSV files, so there is no database, account or internet connection required.
-
-## Screenshots
-
-![Goals Dashboard](images/dashboard.png)
-*Goals Dashboard: totals, goal progress, upcoming contributions and recent transactions.*
-
-![Growth Charts](images/growth-charts.png)
-*Growth Charts: contribution vs. market value, fund allocation, and growth over time.*
-
-![SIP Planner](images/sip-planner.png)
-*SIP Planner: create and manage plans.*
-
-![NAV & Purchases](images/nav-and-purchases.png)
-*NAV & Purchases: NAV history, purchase records and unit accumulation.*
-
 ## Features
 
 - **Goals Dashboard**: total contributions, current market value, unrealized gain/loss, active goal count, per-goal progress bars with remaining target gap, upcoming SIP dates, and recent transactions.
