@@ -1,0 +1,5 @@
+plan_id,plan_name,goal,fund,amount,start,frequency,next_date,target,status
+PLN-DEMO01,Dream Laptop,Buy a new laptop,Alpha Equity Fund,5000.00,2026-01-01,Monthly,2027-01-01,120000.00,Active
+PLN-DEMO02,Emergency Fund,6-month safety net,Beta Balanced Fund,3000.00,2026-01-01,Monthly,2027-01-01,60000.00,Active
+PLN-DEMO03,Higher Study,Master's tuition,Gamma Index Fund,4000.00,2026-01-01,Monthly,2027-01-01,250000.00,Active
+PLN-BAFBA4,Dream Home,Down Payment for Home,Gamma Index Fund,6000.00,2026-03-23,Monthly,2026-12-23,500000.00,Completed
